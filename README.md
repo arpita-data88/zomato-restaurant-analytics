@@ -57,7 +57,7 @@ zomato-restaurant-analytics/
 
 ## 📈 Output
 
-![Zomato Analysis Chart](zomato_analysis.png)
+![Zomato Analysis Chart](zomato_analytics.png)
 
 ---
 
