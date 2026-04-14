@@ -14,9 +14,9 @@
 
 | # | Insight |
 |---|---------|
-| 1 | **Basavanagudi** has the highest avg rating (4.73) — beating premium areas like Indiranagar |
+| 1 | Malleshwaram tops Bengaluru with 4.80 avg rating-CTR's legendary dosa pulling it ahead of Indiranagar and Koramangala |
 | 2 | Restaurants **without** online ordering rated slightly higher on average (4.45 vs 4.27) |
-| 3 | **Best value:** Brahmin's Coffee Bar — ₹80 for two, 4.6⭐, 6200+ votes |
+| 3 | Best value duo: Brahmin's Coffee Bar (₹80, 4.6⭐) and MTR (₹200, 4.9⭐) — both Budget price, both iconic |
 | 4 | South Indian cuisine dominates with the most restaurants and consistently high ratings |
 
 ---
